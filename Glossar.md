@@ -12,10 +12,15 @@ Sammlung von Begriffe und deren Erklärung
 
 xxx
 
+## Programm / Lösung
+
+xxx
+
 ## Stakeholder-Verzeichnis
 
 Auflistung von Stakeholdern, deren Namen und Kontaktdaten und deren Klassifizierung nach Wichtigkeit oder Einfluss.
 Es empfiehlt sich ein Gesprächsprotokoll mit den Stakeholdern und den Anforderungen als Anhang.
+
 ## Testfälle
 
 xxx
