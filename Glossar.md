@@ -16,12 +16,16 @@ xxx
 
 Auflistung von Stakeholdern, deren Namen und Kontaktdaten und deren Klassifizierung nach Wichtigkeit oder Einfluss.
 Es empfiehlt sich ein Gesprächsprotokoll mit den Stakeholdern und den Anforderungen als Anhang.
+## Testfälle
+
+xxx
 
 ## Story-Map
 
 Visuelle Darstellung aller User Stories kategorisiert nach Zielen, Priorität, Releases, ...
 
 Beispiel:
+
 ![image](https://github.com/user-attachments/assets/ca6e9860-e9f6-4e28-835e-1b16bd96cebc)
 
 
